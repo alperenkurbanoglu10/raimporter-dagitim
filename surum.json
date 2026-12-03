@@ -1,9 +1,9 @@
 {
-    "version":  "1.8.259",
+    "version":  "1.8.260",
     "url":  "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.68/RAImporter.exe",
     "sha256":  "E8029B424120AEBF482437C90814D30623C9534A4D55702F167D638103E5BF09",
-    "paket_url":  "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.259/RAImporter-1.8.259-win64.zip",
-    "paket_sha256":  "05DE3F155F1D0C79BA1B0AFF6C1BCFB81E8D52A00625BA7AE07805709388BDC4",
+    "paket_url":  "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.260/RAImporter-1.8.260-win64.zip",
+    "paket_sha256":  "E77E36B16D399977714004674A644AFEA9934E78A5BD8A42DB0E51DC9FE1D62D",
     "bicim":  "onedir",
-    "notes":  "Bolum basliklari acilir/kapanir; Kontroller bolumleri her is acilisinda kapali gelir (Acik/Kapali rozeti baslikta). Kurumsal katalogda PORTAL_ARACCOUNT ACCOUNT_NO."
+    "notes":  "Mizan kontrolu: Surekli sapan kodlar listesi artik yalniz veritabaninda olup Trial Balance raporunda olmayan kodlari gosterir (onceden ters suzuluyordu)."
 }
