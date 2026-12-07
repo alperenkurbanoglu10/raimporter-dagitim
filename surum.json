@@ -1,9 +1,9 @@
 {
-    "version":  "1.8.260",
+    "version":  "1.8.261",
     "url":  "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.68/RAImporter.exe",
     "sha256":  "E8029B424120AEBF482437C90814D30623C9534A4D55702F167D638103E5BF09",
-    "paket_url":  "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.260/RAImporter-1.8.260-win64.zip",
-    "paket_sha256":  "E77E36B16D399977714004674A644AFEA9934E78A5BD8A42DB0E51DC9FE1D62D",
+    "paket_url":  "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.261/RAImporter-1.8.261-win64.zip",
+    "paket_sha256":  "37ECC58F8185215B49564FD16C1A6E60F031B6CBA38CA57ACB9071E927C20CAF",
     "bicim":  "onedir",
-    "notes":  "Mizan kontrolu: Surekli sapan kodlar listesi artik yalniz veritabaninda olup Trial Balance raporunda olmayan kodlari gosterir (onceden ters suzuluyordu)."
+    "notes":  "Export bitis ofseti +1: yeni satirlar, QLIK/TMC hazir listeleri ve R\u0026A sablonu bitisi +1 ile gelir (bugun degisen kayit ertesi gunu beklemez). Kayitli satirlar degismez."
 }
