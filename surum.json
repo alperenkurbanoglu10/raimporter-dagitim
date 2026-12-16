@@ -1,9 +1,9 @@
 {
-    "version":  "1.8.261",
+    "version":  "1.8.263",
     "url":  "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.68/RAImporter.exe",
     "sha256":  "E8029B424120AEBF482437C90814D30623C9534A4D55702F167D638103E5BF09",
-    "paket_url":  "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.261/RAImporter-1.8.261-win64.zip",
-    "paket_sha256":  "37ECC58F8185215B49564FD16C1A6E60F031B6CBA38CA57ACB9071E927C20CAF",
+    "paket_url":  "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.263/RAImporter-1.8.263-win64.zip",
+    "paket_sha256":  "F2FB24AB5CFD8904CEEA4D759A690F2613C3EBF4A510D0D73E8A62DD820A49B4",
     "bicim":  "onedir",
-    "notes":  "Export bitis ofseti +1: yeni satirlar, QLIK/TMC hazir listeleri ve R\u0026A sablonu bitisi +1 ile gelir (bugun degisen kayit ertesi gunu beklemez). Kayitli satirlar degismez."
+    "notes":  "R\u0026A WSDL onbellegi SSO giris sayfasini saklamiyor; \"WSDL indi ama servis tanimi yok\" hatasi duzeldi, teshis zeep hatasini gosteriyor. 1.8.262 (proxy 403 mesaji) dahil."
 }
