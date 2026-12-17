@@ -1,9 +1,9 @@
 {
-  "version": "1.8.264",
+  "version": "1.8.265",
   "url": "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.68/RAImporter.exe",
   "sha256": "E8029B424120AEBF482437C90814D30623C9534A4D55702F167D638103E5BF09",
-  "paket_url": "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.264/RAImporter-1.8.264-win64.zip",
-  "paket_sha256": "CAF89832CCD9743135EBAE88218F6355390D4BC70A86615282FCD5098609BD9E",
+  "paket_url": "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.265/RAImporter-1.8.265-win64.zip",
+  "paket_sha256": "ED165B976B9B57303CFFE244DA647BECD6BBC8156C8D49068C6ADAD4014BE1D1",
   "bicim": "onedir",
-  "notes": "VOID fatura kontrolu: Opera'da VOID, PortalPlus'ta basarili e-faturalar (ayri kontrol, saatte bir; eylem Yoksay 7)"
+  "notes": "VOID kontrolu: PortalPlus'ta otomatik Yoksay (InvoiceStatus/DocumentStatus 7, tek tek, yeniden okuyarak dogrular; varsayilan kapali)"
 }
