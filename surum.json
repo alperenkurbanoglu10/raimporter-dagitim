@@ -1,9 +1,9 @@
 {
-    "version":  "1.8.263",
-    "url":  "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.68/RAImporter.exe",
-    "sha256":  "E8029B424120AEBF482437C90814D30623C9534A4D55702F167D638103E5BF09",
-    "paket_url":  "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.263/RAImporter-1.8.263-win64.zip",
-    "paket_sha256":  "F2FB24AB5CFD8904CEEA4D759A690F2613C3EBF4A510D0D73E8A62DD820A49B4",
-    "bicim":  "onedir",
-    "notes":  "R\u0026A WSDL onbellegi SSO giris sayfasini saklamiyor; \"WSDL indi ama servis tanimi yok\" hatasi duzeldi, teshis zeep hatasini gosteriyor. 1.8.262 (proxy 403 mesaji) dahil."
+  "version": "1.8.264",
+  "url": "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.68/RAImporter.exe",
+  "sha256": "E8029B424120AEBF482437C90814D30623C9534A4D55702F167D638103E5BF09",
+  "paket_url": "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.264/RAImporter-1.8.264-win64.zip",
+  "paket_sha256": "CAF89832CCD9743135EBAE88218F6355390D4BC70A86615282FCD5098609BD9E",
+  "bicim": "onedir",
+  "notes": "VOID fatura kontrolu: Opera'da VOID, PortalPlus'ta basarili e-faturalar (ayri kontrol, saatte bir; eylem Yoksay 7)"
 }
