@@ -1,9 +1,9 @@
 {
-    "version":  "1.8.266",
+    "version":  "1.8.267",
     "url":  "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.68/RAImporter.exe",
     "sha256":  "E8029B424120AEBF482437C90814D30623C9534A4D55702F167D638103E5BF09",
-    "paket_url":  "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.266/RAImporter-1.8.266-win64.zip",
-    "paket_sha256":  "E283EEF31148B11E4E2FC58AA719CB248B9BD788ED7CF72B1C33ADBEA81A6F8A",
+    "paket_url":  "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.267/RAImporter-1.8.267-win64.zip",
+    "paket_sha256":  "824AD03893EA1613DBCC2385D2CE8C8BD2B0B9FE2072F4001369A8C6489860D3",
     "bicim":  "onedir",
-    "notes":  "Tablolar: toplu duzenleme ve satir silme (secili satirlar tek islemde, prova/onay/COMMIT, silmede JSON yedek)"
+    "notes":  "Merkezi sifre: OperaSetup\u0027tan gelen yeni R\u0026A sifresi once R\u0026A girisiyle dogrulanir; reddedilirse yerel (calisan) sifre degistirilmez"
 }
