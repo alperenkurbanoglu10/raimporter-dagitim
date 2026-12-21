@@ -1,9 +1,9 @@
 {
-    "version":  "1.8.267",
+    "version":  "1.8.268",
     "url":  "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.68/RAImporter.exe",
     "sha256":  "E8029B424120AEBF482437C90814D30623C9534A4D55702F167D638103E5BF09",
-    "paket_url":  "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.267/RAImporter-1.8.267-win64.zip",
-    "paket_sha256":  "824AD03893EA1613DBCC2385D2CE8C8BD2B0B9FE2072F4001369A8C6489860D3",
+    "paket_url":  "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.268/RAImporter-1.8.268-win64.zip",
+    "paket_sha256":  "DB12B3D59B198EBFE14F914F7BCC3C8DD0943927FCACBA8AB001BDF37904C3BF",
     "bicim":  "onedir",
-    "notes":  "Merkezi sifre: OperaSetup\u0027tan gelen yeni R\u0026A sifresi once R\u0026A girisiyle dogrulanir; reddedilirse yerel (calisan) sifre degistirilmez"
+    "notes":  "DWH gecmis senkronu: isin yerel tablolari (DWH acilmadan onceki gecmis dahil) DWH sekmesindeki Gecmisi senkronize et ile dogrudan Opera DWH Data API ye gonderilir; istek basina 200 satir"
 }
