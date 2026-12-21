@@ -1,9 +1,9 @@
 {
-    "version":  "1.8.270",
+    "version":  "1.8.271",
     "url":  "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.68/RAImporter.exe",
     "sha256":  "E8029B424120AEBF482437C90814D30623C9534A4D55702F167D638103E5BF09",
-    "paket_url":  "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.270/RAImporter-1.8.270-win64.zip",
-    "paket_sha256":  "A51B341EDFF9C1C5866284C63138C57B42BBFA6F8AC3F0FDECC6AB828C6B07AA",
+    "paket_url":  "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.271/RAImporter-1.8.271-win64.zip",
+    "paket_sha256":  "6EF950096AE8553FBCCB3B0F393B7DC6B2D69A32F9AAE822463BCA099C23B7E3",
     "bicim":  "onedir",
-    "notes":  "PostgreSQL kurulumu: kurulum dosyasini RAImporter indirir (Proxy karti); internetsiz sunucuda Tasima sekmesinden yuklenir; yalniz EnterpriseDB imzali dosya kurulur."
+    "notes":  "Mizan: Opera gun dosyasinda olmayan satirdan gelen farka Financial duzeltmesi gonderilmez; islem gunlugu (P2030) gelince artakalan silinir, gelmezse tek uyari."
 }
