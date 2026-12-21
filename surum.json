@@ -1,9 +1,9 @@
 {
-    "version":  "1.8.269",
+    "version":  "1.8.270",
     "url":  "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.68/RAImporter.exe",
     "sha256":  "E8029B424120AEBF482437C90814D30623C9534A4D55702F167D638103E5BF09",
-    "paket_url":  "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.269/RAImporter-1.8.269-win64.zip",
-    "paket_sha256":  "01FE568AA4513743B709C9DB375BDD7D11E1232C12650D233E55AF6C3F4BDC99",
+    "paket_url":  "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.270/RAImporter-1.8.270-win64.zip",
+    "paket_sha256":  "A51B341EDFF9C1C5866284C63138C57B42BBFA6F8AC3F0FDECC6AB828C6B07AA",
     "bicim":  "onedir",
-    "notes":  "DWH kuyrugu dolunca dosya artik sessizce kaybolmaz: tablo tasma kaydina yazilir, alarm postasi hemen gider ve kuyruk bosalinca tablo yerel veritabanindan DWH ye yeniden gonderilir"
+    "notes":  "PostgreSQL kurulumu: kurulum dosyasini RAImporter indirir (Proxy karti); internetsiz sunucuda Tasima sekmesinden yuklenir; yalniz EnterpriseDB imzali dosya kurulur."
 }
