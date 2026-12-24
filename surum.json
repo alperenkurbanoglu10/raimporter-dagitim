@@ -1,9 +1,9 @@
 {
-    "version":  "1.8.272",
-    "url":  "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.68/RAImporter.exe",
-    "sha256":  "E8029B424120AEBF482437C90814D30623C9534A4D55702F167D638103E5BF09",
-    "paket_url":  "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.272/RAImporter-1.8.272-win64.zip",
-    "paket_sha256":  "2C7C520D73B1910269C7043B2A6C94E1469C81F58214DCDD16E3A48224C9B945",
-    "bicim":  "onedir",
-    "notes":  "VOID fatura kontrolu: yeni bulunan fatura ayni turda postalanir, gunluk posta sinirina takilmaz; ayni fatura yeniden postalanmaz"
+  "version": "1.8.273",
+  "url": "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.68/RAImporter.exe",
+  "sha256": "E8029B424120AEBF482437C90814D30623C9534A4D55702F167D638103E5BF09",
+  "paket_url": "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.273/RAImporter-1.8.273-win64.zip",
+  "paket_sha256": "B92049CA976FE1B60CA45E0DBD937B79645A3AE037E953F69876F520FDD7F948",
+  "bicim": "onedir",
+  "notes": "VOID fatura kontrolu: belge numarasi almis e-fatura PortalPlus'ta Yoksay yapilmaz (e-arsiv yapilir); listede ve postada ayri gosterilir."
 }
