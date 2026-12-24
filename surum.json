@@ -1,9 +1,9 @@
 {
-    "version":  "1.8.271",
+    "version":  "1.8.272",
     "url":  "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.68/RAImporter.exe",
     "sha256":  "E8029B424120AEBF482437C90814D30623C9534A4D55702F167D638103E5BF09",
-    "paket_url":  "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.271/RAImporter-1.8.271-win64.zip",
-    "paket_sha256":  "6EF950096AE8553FBCCB3B0F393B7DC6B2D69A32F9AAE822463BCA099C23B7E3",
+    "paket_url":  "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.272/RAImporter-1.8.272-win64.zip",
+    "paket_sha256":  "2C7C520D73B1910269C7043B2A6C94E1469C81F58214DCDD16E3A48224C9B945",
     "bicim":  "onedir",
-    "notes":  "Mizan: Opera gun dosyasinda olmayan satirdan gelen farka Financial duzeltmesi gonderilmez; islem gunlugu (P2030) gelince artakalan silinir, gelmezse tek uyari."
+    "notes":  "VOID fatura kontrolu: yeni bulunan fatura ayni turda postalanir, gunluk posta sinirina takilmaz; ayni fatura yeniden postalanmaz"
 }
