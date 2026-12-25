@@ -1,9 +1,9 @@
 {
-    "version":  "1.8.275",
+    "version":  "1.8.276",
     "url":  "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.68/RAImporter.exe",
     "sha256":  "E8029B424120AEBF482437C90814D30623C9534A4D55702F167D638103E5BF09",
-    "paket_url":  "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.275/RAImporter-1.8.275-win64.zip",
-    "paket_sha256":  "CA38111EF27471B4B0BA23F8884257AC7D3379C9B63FF13C7153FB29DF7B1092",
+    "paket_url":  "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.276/RAImporter-1.8.276-win64.zip",
+    "paket_sha256":  "AB3F673A99B9D734249A8B44AD598F562BC8541DA958F53C045AF0B73EDEEF88",
     "bicim":  "onedir",
-    "notes":  "VOID fatura kontrolu: e-arsivler listeden secilip tek onayla topluca PortalPlus API ile iptal edilir (en cok 50); elle kontrol otomatik turu ertelemez, sonraki tur saati gorunur."
+    "notes":  "VOID fatura kontrolu: folyo durumu yerel tablo yerine her turda R\u0026A\u0027dan (PORTAL_FOLIOTAX) canli okunur; R\u0026A okunamazsa hicbir faturaya dokunulmaz."
 }
