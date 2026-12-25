@@ -1,9 +1,9 @@
 {
-  "version": "1.8.274",
-  "url": "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.68/RAImporter.exe",
-  "sha256": "E8029B424120AEBF482437C90814D30623C9534A4D55702F167D638103E5BF09",
-  "paket_url": "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.274/RAImporter-1.8.274-win64.zip",
-  "paket_sha256": "6785EFCCA95930188A2237604283395F387E9AF15811BA63D55C810B1826757F",
-  "bicim": "onedir",
-  "notes": "VOID fatura kontrolu: numarali e-arsiv PortalPlus API ile resmen iptal edilir (varsayilan elle, tek fatura; otomatik iptal ayri ayar, kapali). PortalPlus API girisi arayuzden."
+    "version":  "1.8.275",
+    "url":  "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.68/RAImporter.exe",
+    "sha256":  "E8029B424120AEBF482437C90814D30623C9534A4D55702F167D638103E5BF09",
+    "paket_url":  "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.275/RAImporter-1.8.275-win64.zip",
+    "paket_sha256":  "CA38111EF27471B4B0BA23F8884257AC7D3379C9B63FF13C7153FB29DF7B1092",
+    "bicim":  "onedir",
+    "notes":  "VOID fatura kontrolu: e-arsivler listeden secilip tek onayla topluca PortalPlus API ile iptal edilir (en cok 50); elle kontrol otomatik turu ertelemez, sonraki tur saati gorunur."
 }
