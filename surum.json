@@ -1,9 +1,9 @@
 {
-    "version":  "1.8.278",
-    "url":  "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.68/RAImporter.exe",
-    "sha256":  "E8029B424120AEBF482437C90814D30623C9534A4D55702F167D638103E5BF09",
-    "paket_url":  "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.278/RAImporter-1.8.278-win64.zip",
-    "paket_sha256":  "9DAA6282317E3FC29B89AEEDA09063711FDC1A8D270E87C92D0C6A37ACC226ED",
-    "bicim":  "onedir",
-    "notes":  "R\u0026A sekmesine PROTEL REPORTS baglantilarini onar dugmesi eklendi: Shared Folders altindaki DATAMODELS REPORTS raporlari DATAMODELS klasorundeki ayni adli veri modeline baglanir (once prova, onay ve yedek)."
+  "version": "1.8.279",
+  "url": "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.68/RAImporter.exe",
+  "sha256": "E8029B424120AEBF482437C90814D30623C9534A4D55702F167D638103E5BF09",
+  "paket_url": "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.279/RAImporter-1.8.279-win64.zip",
+  "paket_sha256": "8E12665BB6B97AF1A70C748709BB5AFF2BA84192B608E98DF69BD1CCB8BB684A",
+  "bicim": "onedir",
+  "notes": "Bildirim e-postasi ayari: SMTP sunucusu degisince SMTP sifresi yeniden istenir, eksik giris bilgisi ekranda aciklanir. Hazir SMTP ayarini kullanan kurulumlarda degisiklik yok."
 }
