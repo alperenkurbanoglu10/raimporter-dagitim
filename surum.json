@@ -1,9 +1,9 @@
 {
-    "version":  "1.8.280",
-    "url":  "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.68/RAImporter.exe",
-    "sha256":  "E8029B424120AEBF482437C90814D30623C9534A4D55702F167D638103E5BF09",
-    "paket_url":  "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.280/RAImporter-1.8.280-win64.zip",
-    "paket_sha256":  "3235874EFBD7620BFDF224B67DD80D2E3F90916B8A988E6ABB551BA42A30FEDE",
-    "bicim":  "onedir",
-    "notes":  "Mizan kontrolu: PORTAL parametresiyle haric tutulan islem kodu artik \"Surekli sapan kodlar\" listesinde gosterilmez; liste yalniz son 7 gunun kayitlarina bakar. Mizan sonucu ve duzeltme kurallari degismedi."
+  "version": "1.8.281",
+  "url": "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.68/RAImporter.exe",
+  "sha256": "E8029B424120AEBF482437C90814D30623C9534A4D55702F167D638103E5BF09",
+  "paket_url": "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.281/RAImporter-1.8.281-win64.zip",
+  "paket_sha256": "2AD8E6F4B56FCEF8656E7E3F78A8072D7C611CA11BDD7F7C28C332E55C4BE0C1",
+  "bicim": "onedir",
+  "notes": "OperaSetup baglantisi: OperaSetup'ta eslesmeye acilan otelde RAImporter kurulum anahtarini kendisi alir. Calisan baglantilar degismez. R&A sifresi gonderilmez. 1.8.280 degisikliklerini de icerir."
 }
