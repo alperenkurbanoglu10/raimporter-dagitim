@@ -1,9 +1,9 @@
 {
-  "version": "1.8.279",
-  "url": "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.68/RAImporter.exe",
-  "sha256": "E8029B424120AEBF482437C90814D30623C9534A4D55702F167D638103E5BF09",
-  "paket_url": "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.279/RAImporter-1.8.279-win64.zip",
-  "paket_sha256": "8E12665BB6B97AF1A70C748709BB5AFF2BA84192B608E98DF69BD1CCB8BB684A",
-  "bicim": "onedir",
-  "notes": "Bildirim e-postasi ayari: SMTP sunucusu degisince SMTP sifresi yeniden istenir, eksik giris bilgisi ekranda aciklanir. Hazir SMTP ayarini kullanan kurulumlarda degisiklik yok."
+    "version":  "1.8.280",
+    "url":  "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.68/RAImporter.exe",
+    "sha256":  "E8029B424120AEBF482437C90814D30623C9534A4D55702F167D638103E5BF09",
+    "paket_url":  "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.280/RAImporter-1.8.280-win64.zip",
+    "paket_sha256":  "3235874EFBD7620BFDF224B67DD80D2E3F90916B8A988E6ABB551BA42A30FEDE",
+    "bicim":  "onedir",
+    "notes":  "Mizan kontrolu: PORTAL parametresiyle haric tutulan islem kodu artik \"Surekli sapan kodlar\" listesinde gosterilmez; liste yalniz son 7 gunun kayitlarina bakar. Mizan sonucu ve duzeltme kurallari degismedi."
 }
