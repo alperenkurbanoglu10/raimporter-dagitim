@@ -1,9 +1,9 @@
 {
-    "version":  "1.8.283",
-    "url":  "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.68/RAImporter.exe",
-    "sha256":  "E8029B424120AEBF482437C90814D30623C9534A4D55702F167D638103E5BF09",
-    "paket_url":  "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.283/RAImporter-1.8.283-win64.zip",
-    "paket_sha256":  "ADF4FB25F7B33E037F07A8DE8C2C5FE65B59474D8CCA3421BFC596E361E1A91D",
-    "bicim":  "onedir",
-    "notes":  "R\u0026A katalog bakimi, hesapta olmayan RAImporter ve DESTEK/PORTALAKTARIMSORUNLARI klasorlerini olusturup kurumsal raporlarla doldurur. Var olan nesnelerin ustune yazilmaz. Katalogu simdi denetle hicbir sey yazmadan neyin eklenecegini gosterir."
+  "version": "1.8.284",
+  "url": "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.68/RAImporter.exe",
+  "sha256": "E8029B424120AEBF482437C90814D30623C9534A4D55702F167D638103E5BF09",
+  "paket_url": "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.284/RAImporter-1.8.284-win64.zip",
+  "paket_sha256": "D52A0A305F3964FBFD8852357DD7C095E420DC9F0B175D02D182F159C787F785",
+  "bicim": "onedir",
+  "notes": "R&A katalog bakimi, otellerdeki PORTAL_NAME_ACCOUNTS veri modelini kurumsal sorguyla gunceller; ozgun model once yedeklenir, yazilan geri okunup dogrulanir. Standarttan farkli modele, TUI modeline ve cekim listesinde misafir raporu acik olmayan otele dokunulmaz."
 }
