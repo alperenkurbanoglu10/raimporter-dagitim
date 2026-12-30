@@ -1,9 +1,9 @@
 {
-  "version": "1.8.281",
-  "url": "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.68/RAImporter.exe",
-  "sha256": "E8029B424120AEBF482437C90814D30623C9534A4D55702F167D638103E5BF09",
-  "paket_url": "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.281/RAImporter-1.8.281-win64.zip",
-  "paket_sha256": "2AD8E6F4B56FCEF8656E7E3F78A8072D7C611CA11BDD7F7C28C332E55C4BE0C1",
-  "bicim": "onedir",
-  "notes": "OperaSetup baglantisi: OperaSetup'ta eslesmeye acilan otelde RAImporter kurulum anahtarini kendisi alir. Calisan baglantilar degismez. R&A sifresi gonderilmez. 1.8.280 degisikliklerini de icerir."
+    "version":  "1.8.282",
+    "url":  "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.68/RAImporter.exe",
+    "sha256":  "E8029B424120AEBF482437C90814D30623C9534A4D55702F167D638103E5BF09",
+    "paket_url":  "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.282/RAImporter-1.8.282-win64.zip",
+    "paket_sha256":  "650B1990DB0F6162DA9657B82A60CE8A7FFC8D536EFF7F75D974D181609220AD",
+    "bicim":  "onedir",
+    "notes":  "PortalPlus SQL Server aga kapaliysa program nedeni yazar ve o sunucuda calistirilacak hazir duzeltme komutunu verir (cmd ve PowerShell). Kurulum kilavuzuna otel BT icin on hazirlik adimi eklendi. OperaSetup otomatik eslesmesinde beklenmeyen hata ekranda gorunur."
 }
