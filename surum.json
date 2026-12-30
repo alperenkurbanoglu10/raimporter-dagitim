@@ -1,9 +1,9 @@
 {
-    "version":  "1.8.282",
+    "version":  "1.8.283",
     "url":  "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.68/RAImporter.exe",
     "sha256":  "E8029B424120AEBF482437C90814D30623C9534A4D55702F167D638103E5BF09",
-    "paket_url":  "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.282/RAImporter-1.8.282-win64.zip",
-    "paket_sha256":  "650B1990DB0F6162DA9657B82A60CE8A7FFC8D536EFF7F75D974D181609220AD",
+    "paket_url":  "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.283/RAImporter-1.8.283-win64.zip",
+    "paket_sha256":  "ADF4FB25F7B33E037F07A8DE8C2C5FE65B59474D8CCA3421BFC596E361E1A91D",
     "bicim":  "onedir",
-    "notes":  "PortalPlus SQL Server aga kapaliysa program nedeni yazar ve o sunucuda calistirilacak hazir duzeltme komutunu verir (cmd ve PowerShell). Kurulum kilavuzuna otel BT icin on hazirlik adimi eklendi. OperaSetup otomatik eslesmesinde beklenmeyen hata ekranda gorunur."
+    "notes":  "R\u0026A katalog bakimi, hesapta olmayan RAImporter ve DESTEK/PORTALAKTARIMSORUNLARI klasorlerini olusturup kurumsal raporlarla doldurur. Var olan nesnelerin ustune yazilmaz. Katalogu simdi denetle hicbir sey yazmadan neyin eklenecegini gosterir."
 }
