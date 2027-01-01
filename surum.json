@@ -1,9 +1,9 @@
 {
-    "version":  "1.8.285",
+    "version":  "1.8.286",
     "url":  "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.68/RAImporter.exe",
     "sha256":  "E8029B424120AEBF482437C90814D30623C9534A4D55702F167D638103E5BF09",
-    "paket_url":  "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.285/RAImporter-1.8.285-win64.zip",
-    "paket_sha256":  "E492AE0F09C65D6E32F4ACD9F1EDAA163D291FC6FC3F528CDFD922B8E8377D9C",
+    "paket_url":  "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.286/RAImporter-1.8.286-win64.zip",
+    "paket_sha256":  "A640BE6DC64432148616A2C08B481CFCB5EFEA2F7F5D71906364B23656824C2C",
     "bicim":  "onedir",
-    "notes":  "PostgreSQL\u0027i olmayan sunucularda PostgreSQL 18.3 yerine 18.7 kurulur. Var olan PostgreSQL kurulumlari yukseltilmez."
+    "notes":  "R\u0026A rapor tanimini gecici hatayla (XML-20220) veremezse cekim durmaz: ek deneme ve son basarili tanimla devam. VOID fatura kontrolu ve diger R\u0026A raporlari icin gecerli."
 }
