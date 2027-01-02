@@ -1,9 +1,9 @@
 {
-    "version":  "1.8.286",
+    "version":  "1.8.287",
     "url":  "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.68/RAImporter.exe",
     "sha256":  "E8029B424120AEBF482437C90814D30623C9534A4D55702F167D638103E5BF09",
-    "paket_url":  "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.286/RAImporter-1.8.286-win64.zip",
-    "paket_sha256":  "A640BE6DC64432148616A2C08B481CFCB5EFEA2F7F5D71906364B23656824C2C",
+    "paket_url":  "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.287/RAImporter-1.8.287-win64.zip",
+    "paket_sha256":  "942E9FA1D746CCF600A960FF3E7F439A3B1F56A981A7DF8BD8C8ADEF5C2F8E79",
     "bicim":  "onedir",
-    "notes":  "R\u0026A rapor tanimini gecici hatayla (XML-20220) veremezse cekim durmaz: ek deneme ve son basarili tanimla devam. VOID fatura kontrolu ve diger R\u0026A raporlari icin gecerli."
+    "notes":  "Eski dosya temizligi yalniz programin kendi klasorlerinde calisir; baska klasore yonlendiren baglantilarin (junction) icine girmez."
 }
