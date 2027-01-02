@@ -10,7 +10,7 @@
 
   Dosyayi kendi yerinizden (Google Drive / dosya sunucusu / IIS) dagitiyorsaniz:
 
-      powershell -ExecutionPolicy Bypass -File install.ps1 -Url "<INDIRME_LINKI>"
+      powershell -ExecutionPolicy Bypass -File install.ps1 -Url "<INDIRME_LINKI>" -Sha256 "<OZET>"
 
   Sunucu GitHub'a ERISEMIYORSA (cevrimdisi kurulum, 23.09.2026): ortak Google
   Drive klasorundeki (https://drive.google.com/drive/folders/1S7JMDch_Dw1WPiMmCIZJsGet3QZn6oiO)
@@ -30,7 +30,8 @@
       -Sha256     Istege bagli. Beklenen SHA-256 ozeti; tutmazsa kurulum durur.
                   VERILMEZSE: -Url yoksa surum.json'daki ozet, -Url varsa
                   "<Url>.sha256" adresi (GitHub release'teki kardes asset)
-                  kullanilir. Talimattaki sablon metnini ("<...deger...>")
+                  kullanilir; ozet hicbirinden alinamazsa kurulum YAPILMAZ.
+                  Talimattaki sablon metnini ("<...deger...>")
                   oldugu gibi yapistirmayin; betik bunu acikca reddeder.
       -Dir        Kurulum klasoru. VERILMEZSE betik dogru yeri KENDISI bulur:
                   once VAR OLAN kurulum (servis kaydi / calisan program / bilinen
@@ -414,9 +415,15 @@ if (-not $Sha256) {
             Ok "Beklenen ozet yayindan alindi: $($Url).sha256"
         }
     } catch {
-        Say "Ozet dosyasina erisilemedi ($($_.Exception.Message));"
-        Say "-Sha256 da verilmedigi icin dogrulama atlanacak."
+        Say "Ozet dosyasina erisilemedi ($($_.Exception.Message))."
     }
+}
+# Ozet OLMADAN kurulmaz (cevrimdisi -Paket yoluyla ayni kural): dogrulanmamis
+# paket yonetici hakkiyla kurulup servis olarak calisirdi. Indirmeden once durur.
+if (-not $Sha256) {
+    Bad "Paketin beklenen ozeti bulunamadi; dogrulanmamis paket kurulmaz."
+    Say "Ozeti -Sha256 ile verin ya da -Url'yi hic vermeyin (ozet surum.json'dan alinir)."
+    exit 1
 }
 
 # --- indirme ----------------------------------------------------------------
@@ -482,19 +489,14 @@ Ok ($(if ($Paket) { "Kopyalandi" } else { "Indirildi" }) + ": $([math]::Round($s
 
 # --- dogrulama --------------------------------------------------------------
 $hash = (Get-FileHash -LiteralPath $tmp -Algorithm SHA256).Hash.ToUpper()
-if ($Sha256) {
-    if ($hash -ne $Sha256.ToUpper()) {
-        Bad "SHA-256 tutmuyor - dosya bozuk ya da beklenen surum degil."
-        Say "beklenen : $($Sha256.ToUpper())"
-        Say "inen     : $hash"
-        TmpSil $tmp
-        exit 1
-    }
-    Ok "SHA-256 dogrulandi"
-} else {
-    Say "SHA-256 verilmedi, dogrulama atlandi. Inen dosyanin ozeti:"
-    Say "  $hash"
+if ($hash -ne $Sha256.ToUpper()) {
+    Bad "SHA-256 tutmuyor - dosya bozuk ya da beklenen surum degil."
+    Say "beklenen : $($Sha256.ToUpper())"
+    Say "inen     : $hash"
+    TmpSil $tmp
+    exit 1
 }
+Ok "SHA-256 dogrulandi"
 
 # --- calisan surumu durdur --------------------------------------------------
 # Indirme ve dogrulama BITTIKTEN sonra: indirme yarida kalirsa calisan kurulum
