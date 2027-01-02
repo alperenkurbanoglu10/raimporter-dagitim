@@ -618,6 +618,18 @@ try {
     if ($v) { Ok "Surum: $v" }
 } catch { }
 
+# --- klasor izinleri --------------------------------------------------------
+# Servis bu klasordeki dosyalari SYSTEM olarak calistirir; diskin kokunde acilan
+# klasor oturum acan herkese yazma hakki devralir. Isi programin kendisi yapar
+# (security.kurulum_klasorunu_koru); servis de her acilista ayni denetimi kosar.
+# Servissiz masaustu kurulumuna dokunulmaz: orada guncellemeyi kullanici yazar.
+if ($yonetici -and $paketMi -and ($Service -or $svc)) {
+    $izin = ""; $kod = 1
+    try { $izin = (& $exe klasor-izni | Select-Object -Last 1); $kod = $LASTEXITCODE } catch { }
+    if ($kod -eq 0) { Ok "Klasor izinleri: $izin" }
+    else { Say "Klasor izinleri daraltilamadi (kurulumu engellemez): $izin" }
+}
+
 # --- cevrimdisi paket klasoru -----------------------------------------------
 # -Paket ile kurulan sunucu GitHub'a erisemiyor demektir: gece guncellemesi de
 # oradan olamaz. Paket <kurulum>\paket\ altina konur ve guncelleme kaynagi o

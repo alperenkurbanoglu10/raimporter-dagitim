@@ -1,9 +1,9 @@
 {
-    "version":  "1.8.287",
+    "version":  "1.8.289",
     "url":  "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.68/RAImporter.exe",
     "sha256":  "E8029B424120AEBF482437C90814D30623C9534A4D55702F167D638103E5BF09",
-    "paket_url":  "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.287/RAImporter-1.8.287-win64.zip",
-    "paket_sha256":  "942E9FA1D746CCF600A960FF3E7F439A3B1F56A981A7DF8BD8C8ADEF5C2F8E79",
+    "paket_url":  "https://github.com/alperenkurbanoglu10/raimporter-dagitim/releases/download/v1.8.289/RAImporter-1.8.289-win64.zip",
+    "paket_sha256":  "57A67CA21DF8511BB829AFBCDF2AC96A2BCCDF723B00FF91A21D78B90EA69C14",
     "bicim":  "onedir",
-    "notes":  "Eski dosya temizligi yalniz programin kendi klasorlerinde calisir; baska klasore yonlendiren baglantilarin (junction) icine girmez."
+    "notes":  "Muhasebe sayfasi, yonetici parolasi ve program klasoru korumasi eklendi; servisin nadiren kendiliginden kapanmasina yol acan hata duzeltildi."
 }
